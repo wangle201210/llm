@@ -2,6 +2,13 @@
 
 一个支持多种AI模型的HTTP API服务器，提供OpenAI兼容的接口规范。
 
+## 快速开始
+
+```bash
+docker compose up -d
+```
+
+
 ## 支持的模型
 
 - **Embedding模型**: BAAI/bge-m3
